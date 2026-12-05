@@ -3,10 +3,18 @@
     "id": "yin",
 
     "name": "Yin",
-    "bio": "",
+    "bio": "A very cute but shy and cautious bunny",
     "appearance": {},
     "gallery": [
-        "assets/yin/01.png",
-        "assets/yin/02.png"
+        {
+            "title": "Yin Laying Down",
+            "caption": "Loafing around by the fireplace",
+            "path": "assets/bunnies/yin/01.png"
+        },
+        {
+            "title": "Yin Zoomies",
+            "caption": "Running around at the speed of sound",
+            "path": "assets/bunnies/yin/02.png"
+        }
     ]
 }
