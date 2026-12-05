@@ -1,0 +1,11 @@
+{
+    "type": "manifest",
+    "id": "manifest",
+
+    "schema_version": 1,
+    "timestamp": "",
+    "bunnies": {
+        "data/bunnies/yin.json": "..." 
+    }
+
+}

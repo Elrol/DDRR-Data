@@ -1,0 +1,12 @@
+{
+    "type": "profile",
+    "id": "yin",
+
+    "name": "Yin",
+    "bio": "",
+    "appearance": {},
+    "gallery": [
+        "assets/yin/01.png",
+        "assets/yin/02.png"
+    ]
+}
