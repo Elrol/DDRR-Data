@@ -1,0 +1,25 @@
+{
+    "type": "profile",
+    "id": "yang",
+
+    "name": "Yang",
+    "bio": "A very adventurous bunny",
+    "appearance": {},
+    "gallery": [
+        {
+            "title": "Yang Portrait",
+            "caption": "Plotting his escape",
+            "path": "assets/bunnies/yang/01.jpg"
+        },
+        {
+            "title": "Yin and Yang",
+            "caption": "Sitting side by side",
+            "path": "assets/bunnies/yang/02.jpg"
+        },
+        {
+            "title": "Yang Laying Down",
+            "caption": "Flopped out in front of the fireplace",
+            "path": "assets/bunnies/yang/03.png"
+        }
+    ]
+}

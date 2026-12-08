@@ -5,7 +5,8 @@
     "schema_version": 1,
     "timestamp": "",
     "bunnies": {
-        "yin": "data/bunnies/yin.json"
+        "yin": "data/bunnies/yin.json",
+        "yang": "data/bunnies/yang.json"
     }
 
 }
